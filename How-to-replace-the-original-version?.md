@@ -11,6 +11,6 @@
 
 ### Mod Manager (Gale)
 1. Download `notnotnotswipez-MoreCompany-x.x.x.zip` from the [releases](https://github.com/1A3Dev/LC_MoreCompany/releases) page
-2. Open Gale and install the regular version of MoreCompany then disable it (this is so you get notified when there's an update
+2. Open Gale and install the regular version of MoreCompany then disable it (this is so you get notified when the regular version is updated so you can uninstall the local version and re-enable the regular one)
 3. Click Import > Local Mod (at the top of Gale)
 4. Select the zip file that you downloaded in step 1
