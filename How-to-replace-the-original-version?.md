@@ -5,7 +5,7 @@
 
 ### Mod Manager (r2modman/Thunderstore)
 1. Download `notnotnotswipez-MoreCompany-x.x.x.zip` from the [releases](https://github.com/1A3Dev/LC_MoreCompany/releases) page
-2. Open your mod manager to the profile you want
+2. Open your mod manager to the profile you want then install the regular version of MoreCompany
 3. Go to settings and search for "import local mod"
 4. Select the zip file that you downloaded in step 1
 
