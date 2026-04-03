@@ -1,7 +1,7 @@
 ### Manual
 1. Download `MoreCompany.dll` from the [releases](https://github.com/1A3Dev/LC_MoreCompany/releases) page
 2. Find your BepInEx folder
-3. Go to `plugins > notnotnotswipez-MoreCompany` and replace the `MoreCompany.dll` with the `MoreCompany.dll` that you downloaded in step 1.
+3. Go to `BepInEx > plugins > notnotnotswipez-MoreCompany` and replace the `MoreCompany.dll` with the `MoreCompany.dll` that you downloaded in step 1.
 
 ### Mod Manager (r2modman/Thunderstore)
 1. Download `notnotnotswipez-MoreCompany-1.12.0.zip`
