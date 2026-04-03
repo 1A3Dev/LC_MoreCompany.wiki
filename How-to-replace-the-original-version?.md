@@ -1,0 +1,16 @@
+### Manual
+1. Download `MoreCompany.dll`
+2. Find your BepInEx folder
+3. Go to `plugins > notnotnotswipez-MoreCompany` and replace the `MoreCompany.dll` with the one here.
+
+### Mod Manager (r2modman/Thunderstore)
+1. Download `notnotnotswipez-MoreCompany-1.12.0.zip`
+2. Open your mod manager to the profile you want
+3. Go to settings and search for "import local mod"
+4. Select the zip file that you downloaded in step 1
+
+### Mod Manager (Gale)
+1. Download `notnotnotswipez-MoreCompany-1.12.0.zip`
+2. Open Gale and install the regular version of MoreCompany then disable it (this is so you get notified when there's an update
+3. Click Import > Local Mod (at the top of Gale)
+4. Select the zip file that you downloaded in step 1
